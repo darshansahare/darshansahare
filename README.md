@@ -30,9 +30,11 @@ merged PRs in **PetSathi** and **Pinfold**. I also review other people's PRs, wh
 python &nbsp;·&nbsp; javascript &nbsp;·&nbsp; react &nbsp;·&nbsp; vite &nbsp;·&nbsp; fastapi &nbsp;·&nbsp; c++ &nbsp;·&nbsp; mcp &nbsp;·&nbsp; llm apis &nbsp;·&nbsp; sqlite
  
 ### The numbers
- 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=darshansahare&show_icons=true&hide_border=true&bg_color=00000000&title_color=EF9F73&text_color=8b8b8b&icon_color=EF9F73" alt="github stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshansahare&layout=compact&hide_border=true&bg_color=00000000&title_color=EF9F73&text_color=8b8b8b" alt="top languages" />
-<br>
+
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=darshansahare&show_icons=true&hide_border=true&bg_color=00000000&title_color=EF9F73&text_color=8b8b8b&icon_color=EF9F73" alt="GitHub Stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshansahare&layout=compact&hide_border=true&bg_color=00000000&title_color=EF9F73&text_color=8b8b8b" alt="Top Languages" />
+</p>
+
 <img src="assets/divider.svg" width="100%" alt="" />
  
