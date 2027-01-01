@@ -1,5 +1,4 @@
 <img src="assets/divider.svg" width="100%" alt="" />
-<img align="right" src="assets/meme.gif" width="290" alt="cat meme" />
 <img src="assets/intro.svg" width="470" alt="hey, i'm darshan. final-year cse student, building agents, learning dsa" />
 <br>
 i like building things that actually run. Mostly python and react, lately a lot of agentic stuff and security tooling.
